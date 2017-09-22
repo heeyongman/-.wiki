@@ -1,18 +1,5 @@
 Welcome to the - wiki!
-rfe erf 
-#Header1 sdfsdf
-1  rf
-2 dfg
-3 ds
-`github input()`
-# retete
-# etee
-## ertete
-### erterte
-* ert
-* et
-1. ertre
-2. edg
-***
+# 第一章
+## 一、第一个代码
+* 我的笔记
 
-fgdgdgd
